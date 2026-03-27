@@ -1,0 +1,154 @@
+{
+  "summary": {
+    "total_tests": 6,
+    "total_401_responses": 20,
+    "total_429_responses": 1,
+    "total_reuse_detected": 3
+  },
+  "tests": [
+    {
+      "test_name": "1. Cookies + Proxy Headers",
+      "duration_seconds": 0.922,
+      "responses": {
+        "200_ok": 3,
+        "401_unauthorized": 1,
+        "403_forbidden": 0,
+        "429_rate_limited": 0,
+        "5xx_server_error": 0,
+        "other": 0
+      },
+      "auth_metrics": {
+        "refresh_success": 0,
+        "refresh_reuse_detected": 0,
+        "refresh_race_condition": 0,
+        "login_success": 2,
+        "login_failed": 1
+      },
+      "timing": {
+        "avg_response_ms": 129.05,
+        "total_requests": 4
+      },
+      "errors": []
+    },
+    {
+      "test_name": "2. CORS Credentials",
+      "duration_seconds": 0.148,
+      "responses": {
+        "200_ok": 2,
+        "401_unauthorized": 0,
+        "403_forbidden": 0,
+        "429_rate_limited": 0,
+        "5xx_server_error": 0,
+        "other": 0
+      },
+      "auth_metrics": {
+        "refresh_success": 0,
+        "refresh_reuse_detected": 0,
+        "refresh_race_condition": 0,
+        "login_success": 0,
+        "login_failed": 0
+      },
+      "timing": {
+        "avg_response_ms": 2.11,
+        "total_requests": 2
+      },
+      "errors": []
+    },
+    {
+      "test_name": "3. Refresh Storm Prevention",
+      "duration_seconds": 0.809,
+      "responses": {
+        "200_ok": 2,
+        "401_unauthorized": 3,
+        "403_forbidden": 0,
+        "429_rate_limited": 0,
+        "5xx_server_error": 0,
+        "other": 0
+      },
+      "auth_metrics": {
+        "refresh_success": 2,
+        "refresh_reuse_detected": 3,
+        "refresh_race_condition": 0,
+        "login_success": 0,
+        "login_failed": 0
+      },
+      "timing": {
+        "avg_response_ms": 29.19,
+        "total_requests": 5
+      },
+      "errors": []
+    },
+    {
+      "test_name": "4. Rate Limiting",
+      "duration_seconds": 4.945,
+      "responses": {
+        "200_ok": 7,
+        "401_unauthorized": 6,
+        "403_forbidden": 0,
+        "429_rate_limited": 1,
+        "5xx_server_error": 0,
+        "other": 0
+      },
+      "auth_metrics": {
+        "refresh_success": 5,
+        "refresh_reuse_detected": 0,
+        "refresh_race_condition": 0,
+        "login_success": 2,
+        "login_failed": 6
+      },
+      "timing": {
+        "avg_response_ms": 56.0,
+        "total_requests": 14
+      },
+      "errors": []
+    },
+    {
+      "test_name": "5. Legacy Bypass Prevention",
+      "duration_seconds": 1.736,
+      "responses": {
+        "200_ok": 5,
+        "401_unauthorized": 10,
+        "403_forbidden": 0,
+        "429_rate_limited": 0,
+        "5xx_server_error": 0,
+        "other": 1
+      },
+      "auth_metrics": {
+        "refresh_success": 0,
+        "refresh_reuse_detected": 0,
+        "refresh_race_condition": 0,
+        "login_success": 0,
+        "login_failed": 0
+      },
+      "timing": {
+        "avg_response_ms": 32.54,
+        "total_requests": 16
+      },
+      "errors": []
+    },
+    {
+      "test_name": "6. Security Headers",
+      "duration_seconds": 0.269,
+      "responses": {
+        "200_ok": 0,
+        "401_unauthorized": 0,
+        "403_forbidden": 0,
+        "429_rate_limited": 0,
+        "5xx_server_error": 0,
+        "other": 0
+      },
+      "auth_metrics": {
+        "refresh_success": 0,
+        "refresh_reuse_detected": 0,
+        "refresh_race_condition": 0,
+        "login_success": 0,
+        "login_failed": 0
+      },
+      "timing": {
+        "avg_response_ms": 0,
+        "total_requests": 0
+      },
+      "errors": []
+    }
+  ]
+}
